@@ -14,11 +14,10 @@
 <!-- ABOUT ME -->
 ## Sobre mim
 
-Sou bacharel em Ciência e Tecnologia e atualmente graduanda em Engenharia da Computação. Tenho interesse em Ciência de Dados, Engenharia de Dados e desenvolvimento de software, com experiência em análise, tratamento e visualização de dados, além do desenvolvimento de soluções tecnológicas.
 
-Atualmente, atuo como estagiária na Alcoa, trabalhando com tecnologias do ecossistema Microsoft, análise de dados e desenvolvimento de aplicações.
+Sou bacharel em Ciência e Tecnologia e atualmente graduanda em Engenharia da Computação. Tenho experiência em análise, tratamento e visualização de dados, além do desenvolvimento de soluções tecnológicas. Atualmente, estou aprofundando meus conhecimentos em Engenharia de Dados e Ciência de Dados.
 
----
+Atuo como estagiária na Alcoa, trabalhando com tecnologias do ecossistema Microsoft, análise de dados e desenvolvimento de aplicações.
 
 <!-- DATA ANALYTICS -->
 ## Análise de Dados
