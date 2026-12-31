@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Data Analytics | Data Engineering | Data Science</strong>
+  <strong>Data Analyst | Data Engineer | Data Science</strong>
   <br>
 </p>
 
