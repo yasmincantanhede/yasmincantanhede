@@ -1,7 +1,7 @@
 
 <!-- HEADER -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=42&duration=3000&pause=1500&color=D9895B&center=true&vCenter=true&width=850&height=65&lines=Yasmin+Cantanhede" alt="Yasmin Cantanhede" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=24&duration=3000&pause=1500&color=B7A7C8&center=true&vCenter=true&width=850&height=100&lines=Yasmin+Cantanhede_" />
 </p>
 
 <p align="center">
